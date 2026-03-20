@@ -1,0 +1,71 @@
+/*seletor global - reset css */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+
+    display: flex;
+    background-size: cover;
+    justify-content: end;
+}
+
+main {
+    width: 80%;
+    height: 100%;
+
+    background-image: url(../assets/images/cs-bg.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content:center;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+main > img {
+    width: 408px;
+    height: 476px;
+}
+
+header{
+    display:flex;
+    gap: 75px;
+  
+
+}
+.header-title{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+nav{
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+nav > a {
+    color: black;
+    text-decoration: none;
+    font-size: 24px;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+.header-title > p {
+    font-size: 36px;
+    font-family: "Handlee", cursive;
+    font-weight: 800;
+    font-style: normal;
+}
+.header-title > img {
+    height: 48px;
+    width: 48px;
+}
